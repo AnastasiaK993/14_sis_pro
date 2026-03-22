@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\sispro_rab\\fourteen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7535F345-DDE6-4FA7-BF9E-A19C065B693D}|fourteen\\fourteen.vcxproj|C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\sispro_rab\\fourteen\\fourteen\\fourteen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7535F345-DDE6-4FA7-BF9E-A19C065B693D}|fourteen\\fourteen.vcxproj|solutionrelative:fourteen\\fourteen.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "fourteen.cpp",
+              "DocumentMoniker": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\sispro_rab\\fourteen\\fourteen\\fourteen.cpp",
+              "RelativeDocumentMoniker": "fourteen\\fourteen.cpp",
+              "ToolTip": "C:\\Users\\1\\Desktop\\DLya_luchshego_velikolepnogo_Denisa_Olegovicha\\sispro_rab\\fourteen\\fourteen\\fourteen.cpp",
+              "RelativeToolTip": "fourteen\\fourteen.cpp",
+              "ViewState": "AgIAAIIAAAAAAAAAAADwv5sAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-20T06:12:39.605Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
